@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h2>Ristorante "Angular Gourmet"</h2>
+    <div class="menu-list">
+        <app-dish-item
+            *ngFor="let p of piatti"
+            [piatto]="p"
+            (cambioQuantita)="aggiornaOrdine($event, p)">
+        </app-dish-item>
+    </div>
+    <hr>
+    <h3>Totale Conto: {{ totale }}€</h3>
+    
+</body>
+</html>

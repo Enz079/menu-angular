@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="dish-row">
+
+        <span>{{ piatto.nome }} - {{ piatto.prezzo }}€</span>
+        <div class="controls">
+    
+            <button (click)="modifica(-1)" [disabled]="piatto.quantita <= 0">-</button>
+            <span class="qty">{{ piatto.quantita }}</span>
+            <button (click)="modifica(1)">+</button>
+        </div>
+    </div>
+    
+</body>
+</html>
